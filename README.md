@@ -163,11 +163,11 @@ Intrusion detection over 1M+ network logs at 99%+ recall. Live PCAP capture, ano
 I fix bugs and ship features in open-source AI and dev-tool projects. This list updates itself every day.
 
 <!-- OSS:START -->
-<p align="center"><b>7 PRs merged</b> · <b>17 open</b> · across <b>4 projects</b></p>
+<p align="center"><b>7 PRs merged</b> · <b>18 open</b> · across <b>4 projects</b></p>
 
 | Project | ⭐ | Merged | Open |
 |---|:-:|:-:|:-:|
-| [**dograh-hq/dograh**](https://github.com/dograh-hq/dograh/pulls?q=author%3AMEGH06)<br/><sub>Open source voice AI platform</sub> | 6.4k | 2 | 1 |
+| [**dograh-hq/dograh**](https://github.com/dograh-hq/dograh/pulls?q=author%3AMEGH06)<br/><sub>Open source voice AI platform</sub> | 6.4k | 2 | 2 |
 | [**trustgraph-ai/trustgraph**](https://github.com/trustgraph-ai/trustgraph/pulls?q=author%3AMEGH06)<br/><sub>Ontology-driven AI infrastructure</sub> | 3.6k | 5 | · |
 | [**mozarkai/optics-framework**](https://github.com/mozarkai/optics-framework/pulls?q=author%3AMEGH06)<br/><sub>Open-source test automation for Android, iOS, web, smart TV</sub> | 596 | · | 10 |
 | [**dbpedia/agentic-kgqa**](https://github.com/dbpedia/agentic-kgqa/pulls?q=author%3AMEGH06)<br/><sub>Agentic Knowledge-Graph Question Answering over DBpedia</sub> | 1 | · | 6 |
@@ -179,6 +179,7 @@ I fix bugs and ship features in open-source AI and dev-tool projects. This list 
 
 - 🟣 merged · [fix(llm): skip non-JSON brace spans before the JSON object in LLM responses](https://github.com/dograh-hq/dograh/pull/1140)
 - 🟣 merged · [fix(workflow): keep legacy pre_call_fetch_enabled through save sanitization](https://github.com/dograh-hq/dograh/pull/1139)
+- 🟢 open · [fix(campaigns): don't reject CSVs with several blank header cells as duplicates](https://github.com/dograh-hq/dograh/pull/1167)
 - 🟢 open · [fix(campaigns): strip whitespace from CSV phone numbers at sync](https://github.com/dograh-hq/dograh/pull/1151)
 
 **trustgraph-ai/trustgraph**
