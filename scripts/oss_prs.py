@@ -56,33 +56,18 @@ def render(prs) -> str:
 
     info = {name: api(f"/repos/{name}") for name in repos}
     order = sorted(repos, key=lambda n: (-info[n]["stargazers_count"], n))
-    n_merged = sum(m for prs_ in repos.values() for m, *_ in prs_)
-    n_open = sum(not m for prs_ in repos.values() for m, *_ in prs_)
 
-    out = [
-        f'<p align="center"><b>{n_merged} PRs merged</b> · <b>{n_open} open</b> · '
-        f"across <b>{len(repos)} projects</b></p>",
-        "",
-        "| Project | ⭐ | Merged | Open |",
-        "|---|:-:|:-:|:-:|",
-    ]
+    out = []
     for name in order:
         desc = (info[name].get("description") or "").split(".")[0].split(" (")[0].strip()
-        if len(desc) > 70:
-            desc = desc[:67].rstrip() + "…"
-        merged = sum(m for m, *_ in repos[name])
-        out.append(
-            f"| [**{name}**](https://github.com/{name}/pulls?q=author%3A{USER})<br/><sub>{desc}</sub> "
-            f"| {stars(info[name]['stargazers_count'])} | {merged or '·'} | {len(repos[name]) - merged or '·'} |"
-        )
+        out.append(f"- [**{name}**](https://github.com/{name}/pulls?q=author%3A{USER}) · {desc}")
 
-    out += ["", "<details>", "<summary><b>All pull requests</b></summary>", ""]
+    out += ["", "<details>", "<summary>Pull requests</summary>", ""]
     for name in order:
         out.append(f"**{name}**")
         out.append("")
         for merged, title, url, num in sorted(repos[name], key=lambda p: (not p[0], -p[3])):
-            badge = "🟣 merged" if merged else "🟢 open"
-            out.append(f"- {badge} · [{title}]({url})")
+            out.append(f"- [{title}]({url})" + (" <sub>merged</sub>" if merged else ""))
         out.append("")
     out.append("</details>")
     return "\n".join(out)

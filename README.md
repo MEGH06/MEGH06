@@ -158,59 +158,58 @@ Intrusion detection over 1M+ network logs at 99%+ recall. Live PCAP capture, ano
 
 ---
 
-## Open source contributions
+## Open source
 
-I fix bugs and ship features in open-source AI and dev-tool projects. This list updates itself every day.
+Projects I've been sending fixes to:
 
 <!-- OSS:START -->
-<p align="center"><b>7 PRs merged</b> · <b>18 open</b> · across <b>4 projects</b></p>
-
-| Project | ⭐ | Merged | Open |
-|---|:-:|:-:|:-:|
-| [**dograh-hq/dograh**](https://github.com/dograh-hq/dograh/pulls?q=author%3AMEGH06)<br/><sub>Open source voice AI platform</sub> | 6.4k | 2 | 2 |
-| [**trustgraph-ai/trustgraph**](https://github.com/trustgraph-ai/trustgraph/pulls?q=author%3AMEGH06)<br/><sub>Ontology-driven AI infrastructure</sub> | 3.6k | 5 | · |
-| [**mozarkai/optics-framework**](https://github.com/mozarkai/optics-framework/pulls?q=author%3AMEGH06)<br/><sub>Open-source test automation for Android, iOS, web, smart TV</sub> | 596 | · | 10 |
-| [**dbpedia/agentic-kgqa**](https://github.com/dbpedia/agentic-kgqa/pulls?q=author%3AMEGH06)<br/><sub>Agentic Knowledge-Graph Question Answering over DBpedia</sub> | 1 | · | 6 |
+- [**dograh-hq/dograh**](https://github.com/dograh-hq/dograh/pulls?q=author%3AMEGH06) · Open source voice AI platform
+- [**trustgraph-ai/trustgraph**](https://github.com/trustgraph-ai/trustgraph/pulls?q=author%3AMEGH06) · Ontology-driven AI infrastructure
+- [**mozarkai/optics-framework**](https://github.com/mozarkai/optics-framework/pulls?q=author%3AMEGH06) · Open-source test automation for Android, iOS, web, smart TV
+- [**dbpedia/agentic-kgqa**](https://github.com/dbpedia/agentic-kgqa/pulls?q=author%3AMEGH06) · Agentic Knowledge-Graph Question Answering over DBpedia
 
 <details>
-<summary><b>All pull requests</b></summary>
+<summary>Pull requests</summary>
 
 **dograh-hq/dograh**
 
-- 🟣 merged · [fix(llm): skip non-JSON brace spans before the JSON object in LLM responses](https://github.com/dograh-hq/dograh/pull/1140)
-- 🟣 merged · [fix(workflow): keep legacy pre_call_fetch_enabled through save sanitization](https://github.com/dograh-hq/dograh/pull/1139)
-- 🟢 open · [fix(campaigns): don't reject CSVs with several blank header cells as duplicates](https://github.com/dograh-hq/dograh/pull/1167)
-- 🟢 open · [fix(campaigns): strip whitespace from CSV phone numbers at sync](https://github.com/dograh-hq/dograh/pull/1151)
+- [fix(llm): skip non-JSON brace spans before the JSON object in LLM responses](https://github.com/dograh-hq/dograh/pull/1140) <sub>merged</sub>
+- [fix(workflow): keep legacy pre_call_fetch_enabled through save sanitization](https://github.com/dograh-hq/dograh/pull/1139) <sub>merged</sub>
+- [fix(workflow): report an edge to a missing node as a validation error, not a 500](https://github.com/dograh-hq/dograh/pull/1173)
+- [fix(qa): coerce a QA reply's "tags" to a list](https://github.com/dograh-hq/dograh/pull/1171)
+- [fix(campaigns): skip rows that are never dialled in the template-variable check](https://github.com/dograh-hq/dograh/pull/1169)
+- [fix(campaigns): don't reject CSVs with several blank header cells as duplicates](https://github.com/dograh-hq/dograh/pull/1167)
+- [fix(campaigns): strip whitespace from CSV phone numbers at sync](https://github.com/dograh-hq/dograh/pull/1151)
 
 **trustgraph-ai/trustgraph**
 
-- 🟣 merged · [fix(azure-openai, tgi): apply response schema in streaming requests](https://github.com/trustgraph-ai/trustgraph/pull/1328)
-- 🟣 merged · [fix(cli): honour has_header: false in tg-load-structured-data CSV parsing](https://github.com/trustgraph-ai/trustgraph/pull/1327)
-- 🟣 merged · [fix(vertexai): apply response schema in Gemini streaming requests](https://github.com/trustgraph-ai/trustgraph/pull/1326)
-- 🟣 merged · [fix(triples-client): propagate request errors from query_gen instead of hanging](https://github.com/trustgraph-ai/trustgraph/pull/1325)
-- 🟣 merged · [fix(graph-diff-rag): compare Term types against schema constants so literal language tags are kept](https://github.com/trustgraph-ai/trustgraph/pull/1324)
+- [fix(azure-openai, tgi): apply response schema in streaming requests](https://github.com/trustgraph-ai/trustgraph/pull/1328) <sub>merged</sub>
+- [fix(cli): honour has_header: false in tg-load-structured-data CSV parsing](https://github.com/trustgraph-ai/trustgraph/pull/1327) <sub>merged</sub>
+- [fix(vertexai): apply response schema in Gemini streaming requests](https://github.com/trustgraph-ai/trustgraph/pull/1326) <sub>merged</sub>
+- [fix(triples-client): propagate request errors from query_gen instead of hanging](https://github.com/trustgraph-ai/trustgraph/pull/1325) <sub>merged</sub>
+- [fix(graph-diff-rag): compare Term types against schema constants so literal language tags are kept](https://github.com/trustgraph-ai/trustgraph/pull/1324) <sub>merged</sub>
 
 **mozarkai/optics-framework**
 
-- 🟢 open · [fix(config): name an unknown driver or element source and list the known ones](https://github.com/mozarkai/optics-framework/pull/2017)
-- 🟢 open · [feat(selenium): swipe by mouse wheel as Playwright does](https://github.com/mozarkai/optics-framework/pull/2011)
-- 🟢 open · [feat(tn3270): compare mainframe screens when --repeat looks for a flaky step](https://github.com/mozarkai/optics-framework/pull/2009)
-- 🟢 open · [fix(selenium): report a session a JSON Wire hub dropped as E0106](https://github.com/mozarkai/optics-framework/pull/2005)
-- 🟢 open · [fix(web): give Get App Version the browser's version on Playwright and Selenium](https://github.com/mozarkai/optics-framework/pull/2002)
-- 🟢 open · [fix(quickstart): expand ~ in the project location](https://github.com/mozarkai/optics-framework/pull/1994)
-- 🟢 open · [fix(mcp): deliver send_feedback reports that hold non-ASCII text](https://github.com/mozarkai/optics-framework/pull/1987)
-- 🟢 open · [fix(cli): quote the project path in the commands Optics tells you to run](https://github.com/mozarkai/optics-framework/pull/1985)
-- 🟢 open · [fix(doctor): fail a Selenium config that execute refuses for missing capabilities](https://github.com/mozarkai/optics-framework/pull/1983)
-- 🟢 open · [feat(serve): share sessions between servers through one store](https://github.com/mozarkai/optics-framework/pull/1381)
+- [fix(config): name an unknown driver or element source and list the known ones](https://github.com/mozarkai/optics-framework/pull/2017)
+- [feat(selenium): swipe by mouse wheel as Playwright does](https://github.com/mozarkai/optics-framework/pull/2011)
+- [feat(tn3270): compare mainframe screens when --repeat looks for a flaky step](https://github.com/mozarkai/optics-framework/pull/2009)
+- [fix(selenium): report a session a JSON Wire hub dropped as E0106](https://github.com/mozarkai/optics-framework/pull/2005)
+- [fix(web): give Get App Version the browser's version on Playwright and Selenium](https://github.com/mozarkai/optics-framework/pull/2002)
+- [fix(quickstart): expand ~ in the project location](https://github.com/mozarkai/optics-framework/pull/1994)
+- [fix(mcp): deliver send_feedback reports that hold non-ASCII text](https://github.com/mozarkai/optics-framework/pull/1987)
+- [fix(cli): quote the project path in the commands Optics tells you to run](https://github.com/mozarkai/optics-framework/pull/1985)
+- [fix(doctor): fail a Selenium config that execute refuses for missing capabilities](https://github.com/mozarkai/optics-framework/pull/1983)
+- [feat(serve): share sessions between servers through one store](https://github.com/mozarkai/optics-framework/pull/1381)
 
 **dbpedia/agentic-kgqa**
 
-- 🟢 open · [Stop calculate_redirect from recursing forever on a redirect loop](https://github.com/dbpedia/agentic-kgqa/pull/16)
-- 🟢 open · [evaluate: normalise the benchmark name; DB26 silently ran DB25](https://github.com/dbpedia/agentic-kgqa/pull/15)
-- 🟢 open · [Strip SPARQL/sql/rq fence tags of any case in _extract_sparql](https://github.com/dbpedia/agentic-kgqa/pull/14)
-- 🟢 open · [Fix column-superset allowance scoring wrong answers as F1 = 1.0 (and correct ones as 0.0)](https://github.com/dbpedia/agentic-kgqa/pull/13)
-- 🟢 open · [Fix median steps in eval summary when questions error (and the IndexError it causes)](https://github.com/dbpedia/agentic-kgqa/pull/11)
-- 🟢 open · [Validator: don't treat failed probe queries as empty results](https://github.com/dbpedia/agentic-kgqa/pull/10)
+- [Stop calculate_redirect from recursing forever on a redirect loop](https://github.com/dbpedia/agentic-kgqa/pull/16)
+- [evaluate: normalise the benchmark name; DB26 silently ran DB25](https://github.com/dbpedia/agentic-kgqa/pull/15)
+- [Strip SPARQL/sql/rq fence tags of any case in _extract_sparql](https://github.com/dbpedia/agentic-kgqa/pull/14)
+- [Fix column-superset allowance scoring wrong answers as F1 = 1.0 (and correct ones as 0.0)](https://github.com/dbpedia/agentic-kgqa/pull/13)
+- [Fix median steps in eval summary when questions error (and the IndexError it causes)](https://github.com/dbpedia/agentic-kgqa/pull/11)
+- [Validator: don't treat failed probe queries as empty results](https://github.com/dbpedia/agentic-kgqa/pull/10)
 
 </details>
 <!-- OSS:END -->
