@@ -163,18 +163,61 @@ Intrusion detection over 1M+ network logs at 99%+ recall. Live PCAP capture, ano
 Projects I've been sending fixes to:
 
 <!-- OSS:START -->
+- [**HKUDS/LightRAG**](https://github.com/HKUDS/LightRAG/pulls?q=author%3AMEGH06) · [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation
+- [**getzep/graphiti**](https://github.com/getzep/graphiti/pulls?q=author%3AMEGH06) · Build Real-Time Knowledge Graphs for AI Agents
+- [**pipecat-ai/pipecat**](https://github.com/pipecat-ai/pipecat/pulls?q=author%3AMEGH06) · Open Source framework for voice agents, multimodal apps, and realtime AI
+- [**neuml/txtai**](https://github.com/neuml/txtai/pulls?q=author%3AMEGH06) · 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows
+- [**Arize-ai/phoenix**](https://github.com/Arize-ai/phoenix/pulls?q=author%3AMEGH06) · AI Observability & Evaluation
 - [**dograh-hq/dograh**](https://github.com/dograh-hq/dograh/pulls?q=author%3AMEGH06) · Open source voice AI platform
 - [**trustgraph-ai/trustgraph**](https://github.com/trustgraph-ai/trustgraph/pulls?q=author%3AMEGH06) · Ontology-driven AI infrastructure
+- [**qdrant/fastembed**](https://github.com/qdrant/fastembed/pulls?q=author%3AMEGH06) · Fast, Accurate, Lightweight Python library to make State of the Art Embedding
 - [**mozarkai/optics-framework**](https://github.com/mozarkai/optics-framework/pulls?q=author%3AMEGH06) · Open-source test automation for Android, iOS, web, smart TV
 - [**dbpedia/agentic-kgqa**](https://github.com/dbpedia/agentic-kgqa/pulls?q=author%3AMEGH06) · Agentic Knowledge-Graph Question Answering over DBpedia
 
 <details>
 <summary>Pull requests</summary>
 
+**HKUDS/LightRAG**
+
+- [fix(nano): return matrix vectors for rows without the compressed copy](https://github.com/HKUDS/LightRAG/pull/5326) <sub>merged</sub>
+- [fix(api): stamp delete and clear job_start in UTC](https://github.com/HKUDS/LightRAG/pull/5325) <sub>merged</sub>
+- [fix(extraction): keep a spaced <#> in free text instead of splitting on it](https://github.com/HKUDS/LightRAG/pull/5324) <sub>merged</sub>
+- [fix(query): key KG answers on the content-heading setting the context used](https://github.com/HKUDS/LightRAG/pull/5314) <sub>merged</sub>
+- [fix(utils_graph): keep file_path in vector rows rewritten by entity/relation edits](https://github.com/HKUDS/LightRAG/pull/5307) <sub>merged</sub>
+- [fix(networkx): don't report truncation for a sibling visited at the same depth](https://github.com/HKUDS/LightRAG/pull/5306) <sub>merged</sub>
+- [fix(utils): strip a code fence with spaces before its info string](https://github.com/HKUDS/LightRAG/pull/5346)
+
+**getzep/graphiti**
+
+- [Compare saga reference times in UTC in add_episode_bulk](https://github.com/getzep/graphiti/pull/2345)
+- [Apply last_n across groups in multi-group retrieve_episodes](https://github.com/getzep/graphiti/pull/2344)
+
+**pipecat-ai/pipecat**
+
+- [Draw images synced with audio in live video output](https://github.com/pipecat-ai/pipecat/pull/7471)
+- [Keep live video at its frame rate after a late image](https://github.com/pipecat-ai/pipecat/pull/7470)
+
+**neuml/txtai**
+
+- [Resolve reranker as the similarity for rag and extractor in application configs](https://github.com/neuml/txtai/pull/1908) <sub>merged</sub>
+- [Apply the API limit default and cap to explain and batchexplain](https://github.com/neuml/txtai/pull/1907) <sub>merged</sub>
+- [Cap SQLite ANN search limit at the sqlite-vec maximum](https://github.com/neuml/txtai/pull/1906) <sub>merged</sub>
+- [Keep ellipses and periods before closing quotes in Summary pipeline output](https://github.com/neuml/txtai/pull/1919)
+- [Prepare explain permutations the same way as the full text](https://github.com/neuml/txtai/pull/1911)
+- [Remove stop words before splitting words into ngrams](https://github.com/neuml/txtai/pull/1910)
+
+**Arize-ai/phoenix**
+
+- [fix(evals): clear criterion score columns when every row fails on re-evaluation](https://github.com/Arize-ai/phoenix/pull/18832)
+
 **dograh-hq/dograh**
 
 - [fix(llm): skip non-JSON brace spans before the JSON object in LLM responses](https://github.com/dograh-hq/dograh/pull/1140) <sub>merged</sub>
 - [fix(workflow): keep legacy pre_call_fetch_enabled through save sanitization](https://github.com/dograh-hq/dograh/pull/1139) <sub>merged</sub>
+- [fix(qa): document QA prompt placeholders with the {{ }} syntax that renders](https://github.com/dograh-hq/dograh/pull/1181)
+- [fix(replay): compute ttft p90 by nearest rank instead of returning the max](https://github.com/dograh-hq/dograh/pull/1179)
+- [fix(qa): don't cache a failed node-summary generation as an empty summary](https://github.com/dograh-hq/dograh/pull/1177)
+- [fix(workflow): reject an out-of-range Delayed Start duration at publish](https://github.com/dograh-hq/dograh/pull/1175)
 - [fix(workflow): report an edge to a missing node as a validation error, not a 500](https://github.com/dograh-hq/dograh/pull/1173)
 - [fix(qa): coerce a QA reply's "tags" to a list](https://github.com/dograh-hq/dograh/pull/1171)
 - [fix(campaigns): skip rows that are never dialled in the template-variable check](https://github.com/dograh-hq/dograh/pull/1169)
@@ -188,6 +231,10 @@ Projects I've been sending fixes to:
 - [fix(vertexai): apply response schema in Gemini streaming requests](https://github.com/trustgraph-ai/trustgraph/pull/1326) <sub>merged</sub>
 - [fix(triples-client): propagate request errors from query_gen instead of hanging](https://github.com/trustgraph-ai/trustgraph/pull/1325) <sub>merged</sub>
 - [fix(graph-diff-rag): compare Term types against schema constants so literal language tags are kept](https://github.com/trustgraph-ai/trustgraph/pull/1324) <sub>merged</sub>
+
+**qdrant/fastembed**
+
+- [fix: keep the flags of special tokens named by string in special_tokens_map.json](https://github.com/qdrant/fastembed/pull/1012)
 
 **mozarkai/optics-framework**
 
