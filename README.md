@@ -199,16 +199,16 @@ Projects I've been sending fixes to:
 
 **neuml/txtai**
 
+- [Keep ellipses and periods before closing quotes in Summary pipeline output](https://github.com/neuml/txtai/pull/1919) <sub>merged</sub>
+- [Prepare explain permutations the same way as the full text](https://github.com/neuml/txtai/pull/1911) <sub>merged</sub>
+- [Remove stop words before splitting words into ngrams](https://github.com/neuml/txtai/pull/1910) <sub>merged</sub>
 - [Resolve reranker as the similarity for rag and extractor in application configs](https://github.com/neuml/txtai/pull/1908) <sub>merged</sub>
 - [Apply the API limit default and cap to explain and batchexplain](https://github.com/neuml/txtai/pull/1907) <sub>merged</sub>
 - [Cap SQLite ANN search limit at the sqlite-vec maximum](https://github.com/neuml/txtai/pull/1906) <sub>merged</sub>
-- [Keep ellipses and periods before closing quotes in Summary pipeline output](https://github.com/neuml/txtai/pull/1919)
-- [Prepare explain permutations the same way as the full text](https://github.com/neuml/txtai/pull/1911)
-- [Remove stop words before splitting words into ngrams](https://github.com/neuml/txtai/pull/1910)
 
 **Arize-ai/phoenix**
 
-- [fix(evals): clear criterion score columns when every row fails on re-evaluation](https://github.com/Arize-ai/phoenix/pull/18832)
+- [fix(evals): clear criterion score columns when every row fails on re-evaluation](https://github.com/Arize-ai/phoenix/pull/18832) <sub>merged</sub>
 
 **dograh-hq/dograh**
 
