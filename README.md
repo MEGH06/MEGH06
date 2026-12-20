@@ -165,11 +165,12 @@ Projects I've been sending fixes to:
 <!-- OSS:START -->
 - [**HKUDS/LightRAG**](https://github.com/HKUDS/LightRAG/pulls?q=author%3AMEGH06) · [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation
 - [**getzep/graphiti**](https://github.com/getzep/graphiti/pulls?q=author%3AMEGH06) · Build Real-Time Knowledge Graphs for AI Agents
+- [**jitsi/jitsi-meet**](https://github.com/jitsi/jitsi-meet/pulls?q=author%3AMEGH06) · Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application
 - [**pipecat-ai/pipecat**](https://github.com/pipecat-ai/pipecat/pulls?q=author%3AMEGH06) · Open Source framework for voice agents, multimodal apps, and realtime AI
 - [**neuml/txtai**](https://github.com/neuml/txtai/pulls?q=author%3AMEGH06) · 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows
 - [**Arize-ai/phoenix**](https://github.com/Arize-ai/phoenix/pulls?q=author%3AMEGH06) · AI Observability & Evaluation
 - [**dograh-hq/dograh**](https://github.com/dograh-hq/dograh/pulls?q=author%3AMEGH06) · Open source voice AI platform
-- [**trustgraph-ai/trustgraph**](https://github.com/trustgraph-ai/trustgraph/pulls?q=author%3AMEGH06) · Ontology-driven AI infrastructure
+- [**trustgraph-ai/trustgraph**](https://github.com/trustgraph-ai/trustgraph/pulls?q=author%3AMEGH06) · Ontology native AI infrastructure with sovereign model harness
 - [**qdrant/fastembed**](https://github.com/qdrant/fastembed/pulls?q=author%3AMEGH06) · Fast, Accurate, Lightweight Python library to make State of the Art Embedding
 - [**mozarkai/optics-framework**](https://github.com/mozarkai/optics-framework/pulls?q=author%3AMEGH06) · Open-source test automation for Android, iOS, web, smart TV
 - [**dbpedia/agentic-kgqa**](https://github.com/dbpedia/agentic-kgqa/pulls?q=author%3AMEGH06) · Agentic Knowledge-Graph Question Answering over DBpedia
@@ -186,11 +187,18 @@ Projects I've been sending fixes to:
 - [fix(query): key KG answers on the content-heading setting the context used](https://github.com/HKUDS/LightRAG/pull/5314) <sub>merged</sub>
 - [fix(utils_graph): keep file_path in vector rows rewritten by entity/relation edits](https://github.com/HKUDS/LightRAG/pull/5307) <sub>merged</sub>
 - [fix(networkx): don't report truncation for a sibling visited at the same depth](https://github.com/HKUDS/LightRAG/pull/5306) <sub>merged</sub>
+- [fix(markdown): keep a line holding two $$ spans as text](https://github.com/HKUDS/LightRAG/pull/5448)
+- [fix(chunk_schema): stop a literal tag opener from capturing a later real tag](https://github.com/HKUDS/LightRAG/pull/5433)
 
 **getzep/graphiti**
 
 - [Compare saga reference times in UTC in add_episode_bulk](https://github.com/getzep/graphiti/pull/2345)
 - [Apply last_n across groups in multi-group retrieve_episodes](https://github.com/getzep/graphiti/pull/2344)
+
+**jitsi/jitsi-meet**
+
+- [fix(video-quality): keep a configured height that equals another level's default](https://github.com/jitsi/jitsi-meet/pull/18884) <sub>merged</sub>
+- [fix(polls): ignore surrounding whitespace when checking for duplicate options](https://github.com/jitsi/jitsi-meet/pull/18887)
 
 **pipecat-ai/pipecat**
 
@@ -205,6 +213,7 @@ Projects I've been sending fixes to:
 - [Resolve reranker as the similarity for rag and extractor in application configs](https://github.com/neuml/txtai/pull/1908) <sub>merged</sub>
 - [Apply the API limit default and cap to explain and batchexplain](https://github.com/neuml/txtai/pull/1907) <sub>merged</sub>
 - [Cap SQLite ANN search limit at the sqlite-vec maximum](https://github.com/neuml/txtai/pull/1906) <sub>merged</sub>
+- [Apply the default scale when sparse scoring normalize is a non-Bayesian method name](https://github.com/neuml/txtai/pull/1955)
 
 **Arize-ai/phoenix**
 
