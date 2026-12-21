@@ -197,8 +197,8 @@ Projects I've been sending fixes to:
 
 **jitsi/jitsi-meet**
 
+- [fix(polls): ignore surrounding whitespace when checking for duplicate options](https://github.com/jitsi/jitsi-meet/pull/18887) <sub>merged</sub>
 - [fix(video-quality): keep a configured height that equals another level's default](https://github.com/jitsi/jitsi-meet/pull/18884) <sub>merged</sub>
-- [fix(polls): ignore surrounding whitespace when checking for duplicate options](https://github.com/jitsi/jitsi-meet/pull/18887)
 
 **pipecat-ai/pipecat**
 
@@ -207,13 +207,13 @@ Projects I've been sending fixes to:
 
 **neuml/txtai**
 
+- [Apply the default scale when sparse scoring normalize is a non-Bayesian method name](https://github.com/neuml/txtai/pull/1955) <sub>merged</sub>
 - [Keep ellipses and periods before closing quotes in Summary pipeline output](https://github.com/neuml/txtai/pull/1919) <sub>merged</sub>
 - [Prepare explain permutations the same way as the full text](https://github.com/neuml/txtai/pull/1911) <sub>merged</sub>
 - [Remove stop words before splitting words into ngrams](https://github.com/neuml/txtai/pull/1910) <sub>merged</sub>
 - [Resolve reranker as the similarity for rag and extractor in application configs](https://github.com/neuml/txtai/pull/1908) <sub>merged</sub>
 - [Apply the API limit default and cap to explain and batchexplain](https://github.com/neuml/txtai/pull/1907) <sub>merged</sub>
 - [Cap SQLite ANN search limit at the sqlite-vec maximum](https://github.com/neuml/txtai/pull/1906) <sub>merged</sub>
-- [Apply the default scale when sparse scoring normalize is a non-Bayesian method name](https://github.com/neuml/txtai/pull/1955)
 
 **Arize-ai/phoenix**
 
