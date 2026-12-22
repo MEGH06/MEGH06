@@ -180,6 +180,8 @@ Projects I've been sending fixes to:
 
 **HKUDS/LightRAG**
 
+- [fix(markdown): keep a line holding two $$ spans as text](https://github.com/HKUDS/LightRAG/pull/5448) <sub>merged</sub>
+- [fix(chunk_schema): stop a literal tag opener from capturing a later real tag](https://github.com/HKUDS/LightRAG/pull/5433) <sub>merged</sub>
 - [fix(utils): strip a code fence with spaces before its info string](https://github.com/HKUDS/LightRAG/pull/5346) <sub>merged</sub>
 - [fix(nano): return matrix vectors for rows without the compressed copy](https://github.com/HKUDS/LightRAG/pull/5326) <sub>merged</sub>
 - [fix(api): stamp delete and clear job_start in UTC](https://github.com/HKUDS/LightRAG/pull/5325) <sub>merged</sub>
@@ -187,8 +189,6 @@ Projects I've been sending fixes to:
 - [fix(query): key KG answers on the content-heading setting the context used](https://github.com/HKUDS/LightRAG/pull/5314) <sub>merged</sub>
 - [fix(utils_graph): keep file_path in vector rows rewritten by entity/relation edits](https://github.com/HKUDS/LightRAG/pull/5307) <sub>merged</sub>
 - [fix(networkx): don't report truncation for a sibling visited at the same depth](https://github.com/HKUDS/LightRAG/pull/5306) <sub>merged</sub>
-- [fix(markdown): keep a line holding two $$ spans as text](https://github.com/HKUDS/LightRAG/pull/5448)
-- [fix(chunk_schema): stop a literal tag opener from capturing a later real tag](https://github.com/HKUDS/LightRAG/pull/5433)
 
 **getzep/graphiti**
 
