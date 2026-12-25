@@ -202,8 +202,8 @@ Projects I've been sending fixes to:
 
 **pipecat-ai/pipecat**
 
+- [Keep live video at its frame rate after a late image](https://github.com/pipecat-ai/pipecat/pull/7470) <sub>merged</sub>
 - [Draw images synced with audio in live video output](https://github.com/pipecat-ai/pipecat/pull/7471)
-- [Keep live video at its frame rate after a late image](https://github.com/pipecat-ai/pipecat/pull/7470)
 
 **neuml/txtai**
 
